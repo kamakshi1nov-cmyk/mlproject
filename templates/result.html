@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Result</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="result-card">
+
+<h1>Prediction Result</h1>
+
+<div class="meter">
+<div class="meter-fill"></div>
+</div>
+<p class="score">Resume Match Score: 92%</p>
+
+<div class="top-role">
+🏆 {{ prediction }}
+</div>
+
+<div class="top3">
+<div class="mini-card">Java Developer</div>
+<div class="mini-card">Software Engineer</div>
+<div class="mini-card">Backend Developer</div>
+</div>
+
+<a href="/upload" class="btn">Try Another Resume</a>
+
+</div>
+
+</body>
+</html>

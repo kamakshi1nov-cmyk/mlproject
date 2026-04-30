@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Upload Resume</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="upload-card">
+<h1>Upload Resume</h1>
+
+<form action="/predict" method="POST" enctype="multipart/form-data">
+<label class="drop-area">
+<input type="file" name="resume" required hidden>
+<span>📄 Drag & Drop Resume PDF Here<br>or Click to Upload</span>
+</label>
+
+<button type="submit" class="btn">Analyze Resume</button>
+</form>
+
+<a href="/" class="back">← Back</a>
+</div>
+
+</body>
+</html>
